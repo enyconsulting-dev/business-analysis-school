@@ -75,9 +75,9 @@ export default function Footer() {
             <span className="text-gray-500">© 2026 Business Analysis School. All rights reserved.</span>
             
             <div className="flex flex-wrap items-center gap-4 md:gap-8">
-              <Link href="#" className="hover:text-gold transition-colors duration-300 no-underline">Privacy Policy</Link>
-              <Link href="#" className="hover:text-gold transition-colors duration-300 no-underline">Terms of Service</Link>
-              <Link href="#" className="hover:text-gold transition-colors duration-300 no-underline">Refund Policy</Link>
+              <Link href="/privacy-policy" className="hover:text-gold transition-colors duration-300 no-underline">Privacy Policy</Link>
+              <Link href="/terms" className="hover:text-gold transition-colors duration-300 no-underline">Terms of Use</Link>
+              <Link href="/refund-policy" className="hover:text-gold transition-colors duration-300 no-underline">Refund Policy</Link>
             </div>
           </div>
 
